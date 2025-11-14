@@ -1,0 +1,20 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-ggdb",
+      "-std=c23",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/main.o",
+      "src/main.c"
+    ],
+    "directory": "/home/astro/projects/doom",
+    "file": "/home/astro/projects/doom/src/main.c",
+    "output": "/home/astro/projects/doom/build/main.o"
+  }
+]
